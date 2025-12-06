@@ -1,0 +1,5 @@
+# Ignoriere alle Dateien, die "input" im Namen haben (z.B. input.txt, Input.csv, input_01.txt)
+[Ii]nput
+[Ii]nput.*
+[Ii]nput_*
+*input*
